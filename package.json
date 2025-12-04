@@ -1,0 +1,24 @@
+{
+  "name": "riddles_cli_test",
+  "version": "1.0.0",
+  "description": "\"# riddles_cli_test\"",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheJoker12321/riddles_cli_test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/TheJoker12321/riddles_cli_test/issues"
+  },
+  "homepage": "https://github.com/TheJoker12321/riddles_cli_test#readme",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
