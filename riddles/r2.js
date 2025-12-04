@@ -3,5 +3,6 @@ export default {
     name: "Animal Sound",
     taskDescription: "Which of the following makes a 'moo' sound?",
     choices: ["Dog", "Cow", "Cat"],
-    correctAnswer: "1"
+    correctAnswer: "1",
+    difficult: "EASY"
 }
